@@ -1,0 +1,16 @@
+{
+  "name": "envmatch",
+  "version": "0.1.0",
+  "description": "Check that .env has every variable listed in .env.example, without printing values.",
+  "main": "envmatch.js",
+  "bin": {
+    "envmatch": "envmatch.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
